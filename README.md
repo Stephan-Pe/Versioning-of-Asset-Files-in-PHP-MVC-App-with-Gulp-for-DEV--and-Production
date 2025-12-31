@@ -138,7 +138,7 @@ export function serveFiles(done) {
 ### In your index.php (the Router table) load the corresponding variables so that twig loades the right files
 
 ```php
-// Set the application environment for dev/prod settings before al other settings
+// Set the application environment for dev/prod settings before all other settings
 $envFile = file_exists(__DIR__.'/../.env') ? parse_ini_file(__DIR__.'/../.env') : [];
 $_SERVER['APP_ENV'] = $envFile['APP_ENV'] ?? 'prod';
 // after secure session start you can

@@ -39,7 +39,7 @@ class AssetExtension extends AbstractExtension
 }
 
 ```
-## Tell Twig to use function
+## Tell Twig (in this example i am using twig as template engine, rendering HTML files to view) to use function
 
 ```php
         
@@ -114,7 +114,7 @@ For example main.min.js on dev-mode and main-randomHash.min.js on production mod
   }
   ```
 
-### Browser sync can be set up to serve the page on your virtuall domain (mysite.test:3000). Your browser will block the page if you don't pass a valid certificate
+### Browser sync can be set up to serve the page on your virtuall domain (mysite.test:3000). Your browser will block the page if you don't pass a valid certificate. Don't forget to watch PHP files, Browser-sync will notice the changes
 
 ```js
 import browserSync from 'browser-sync';
@@ -163,3 +163,4 @@ $dev = APP_ENV === 'dev';
 APP_ENV=prod  
 
 ```
+Happy coding 🤓
